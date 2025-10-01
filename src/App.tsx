@@ -275,15 +275,15 @@ function App() {
             <div className="temperature-chart p-4 h-64">
               <ResponsiveContainer width="100%" height="100%">
                 <LineChart data={getChartData()}>
-                  <CartesianGrid strokeDasharray="3 3" stroke="oklch(0.3 0 0)" />
+                  <CartesianGrid strokeDasharray="3 3" stroke="oklch(0.35 0 0)" />
                   <XAxis 
                     dataKey="timestamp" 
                     tickFormatter={(value) => format(new Date(value), 'HH:mm')}
-                    stroke="oklch(0.6 0 0)"
+                    stroke="oklch(0.7 0 0)"
                     fontSize={12}
                   />
                   <YAxis 
-                    stroke="oklch(0.6 0 0)"
+                    stroke="oklch(0.7 0 0)"
                     fontSize={12}
                   />
                   <Line 
@@ -390,15 +390,15 @@ function App() {
             <div className="temperature-chart p-4 h-96">
               <ResponsiveContainer width="100%" height="100%">
                 <LineChart data={getChartData()}>
-                  <CartesianGrid strokeDasharray="3 3" stroke="oklch(0.3 0 0)" />
+                  <CartesianGrid strokeDasharray="3 3" stroke="oklch(0.35 0 0)" />
                   <XAxis 
                     dataKey="timestamp" 
                     tickFormatter={(value) => format(new Date(value), 'dd/MM HH:mm')}
-                    stroke="oklch(0.6 0 0)"
+                    stroke="oklch(0.7 0 0)"
                     fontSize={12}
                   />
                   <YAxis 
-                    stroke="oklch(0.6 0 0)"
+                    stroke="oklch(0.7 0 0)"
                     fontSize={12}
                   />
                   <Line 
